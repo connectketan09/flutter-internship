@@ -5,7 +5,7 @@
 Ketan Rajput
 
 ## College
-Vidyalankar Polytechinic 
+college name : Vidyalankar Polytechinic 
 
 ## Internship Details
 - Internship Domain: Flutter Development
